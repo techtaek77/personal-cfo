@@ -1,0 +1,23 @@
+# Personal CFO — 설정 파일
+# setup.sh 실행하면 자동으로 config.yaml이 생성됩니다
+
+# data_source: csv (기본값) | sheets (Google Sheets 연동, 고급)
+data_source: csv
+
+sheets:
+  spreadsheet_id: "YOUR_SPREADSHEET_ID"
+  sheet_name: "Holdings"
+  credentials_path: "~/.config/gws/credentials.json"
+
+csv:
+  path: "config/portfolio.csv"
+
+telegram:
+  bot_token: "YOUR_BOT_TOKEN"
+  chat_id: "YOUR_CHAT_ID"
+
+codex:
+  model: ""  # 비워두면 codex 기본 모델 사용
+
+schedule:
+  cron: "30 8 * * *"  # 매일 아침 8시 30분

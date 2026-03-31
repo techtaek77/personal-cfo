@@ -1,0 +1,20 @@
+# 민감 정보
+config/config.yaml
+config/portfolio.csv
+
+# 하네스 내부 문서
+docs/
+agent-project/
+harness/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# 로그
+logs/*.log
+
+# OS
+.DS_Store

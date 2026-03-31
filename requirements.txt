@@ -1,0 +1,5 @@
+# codex CLI는 별도 설치: npm install -g @openai/codex
+gspread>=6.2.0
+google-auth>=2.49.0
+pyyaml>=6.0.0
+requests>=2.33.0

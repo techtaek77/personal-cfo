@@ -1,0 +1,5 @@
+ticker,name,quantity,avg_price,current_price,dividend_yield,currency
+SCHD,Schwab US Dividend Equity ETF,100,78.50,82.30,3.5,USD
+JEPI,JPMorgan Equity Premium Income,50,55.20,57.10,7.2,USD
+JEPQ,JPMorgan Nasdaq Equity Premium,30,48.00,51.20,9.1,USD
+005930,삼성전자,50,65000,72000,2.1,KRW
